@@ -11,6 +11,6 @@ Sieben-Segment-Display für Microsoft Flight Simulator 2020 und Microsoft Flight
 
 Die Ordner sind für den Import der Originaldateien vorbereitet.
 
-## Optionale PC-Anbindung
+## PC-Anbindung der Displays
 
-[Microsoft-FS2020-To-Arduino von Seahawk240](https://github.com/Seahawk240/Microsoft-FS2020-To-Arduino) ist eine externe Windows-Anwendung für die serielle Verbindung zwischen Microsoft Flight Simulator 2020 und einem Arduino. Download und Arduino-Beispiele sind im Originalprojekt zu finden. Der Betrieb mit Microsoft Flight Simulator 2024 und diesem Display ist noch zu prüfen.
+Für meine Displays verwende ich [Microsoft-FS2020-To-Arduino von Seahawk240](https://github.com/Seahawk240/Microsoft-FS2020-To-Arduino). Das Windows-Programm verbindet Microsoft Flight Simulator über eine serielle Schnittstelle mit dem Arduino. Das Originalprojekt beschreibt MSFS 2020 und stellt den Download sowie Arduino-Beispiele bereit.
