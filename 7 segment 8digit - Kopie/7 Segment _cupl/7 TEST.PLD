@@ -1,0 +1,34 @@
+Name SEVENSEG;
+PartNo GAL22V10;
+Device G22V10;
+
+PIN 2 = D0;
+PIN 3 = D1;
+PIN 4 = D2;
+PIN 5 = D3;
+PIN 6 = DP_IN;
+PIN 7 = BLANK;
+
+PIN 14 = SEG_A;
+PIN 15 = SEG_B;
+PIN 16 = SEG_C;
+PIN 17 = SEG_D;
+PIN 18 = SEG_E;
+PIN 19 = SEG_F;
+PIN 20 = SEG_G;
+PIN 21 = SEG_DP;
+
+SEG_A = !BLANK & (
+ (!D3 & !D2 & !D1 & D0) #   /*1*/
+ (!D3 & D2 & !D1 & !D0) #   /*4*/
+ (D3 & !D2 & D1 & D0)       /*9*/
+);
+
+SEG_B = !BLANK & (
+ (!D3 & D2 & !D1 & D0) #
+ (D3 & !D2 & D1 & !D0)
+);
+
+/* ... ????????? Segmente analog ... */
+
+SEG_DP = !BLANK & DP_IN;

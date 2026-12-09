@@ -1,0 +1,104 @@
+%SIGNAL
+PIN  23 =  A 
+PIN  22 =  B 
+PIN  21 =  C 
+PIN  20 =  D 
+PIN   2 =  D0 
+PIN   3 =  D1 
+PIN   4 =  D2 
+PIN   5 =  D3 
+PIN  16 =  DP 
+PIN   6 =  DP_IN 
+PIN  19 =  E 
+PIN  18 =  F 
+PIN  17 =  G 
+PIN   7 =  M0 
+PIN   8 =  M1 
+%END
+
+%FIELD
+%END
+
+%EQUATION
+A =>
+    !M0 & M1
+  # !D0 & !D2 & !D3 & !M0 & !M1
+  # D0 & D1 & !D2 & !D3 & !M0 & !M1
+  # D0 & !D1 & D2 & !D3 & !M0 & !M1
+  # !D0 & !D1 & !D2 & D3 & !M0 & !M1
+  # !D0 & D1 & D2 & !D3 & !M0 & !M1
+
+B =>
+    !D0 & !D1 & D2 & !D3 & !M0 & !M1
+  # !D2 & !D3 & !M0 & !M1
+
+C =>
+    !D1 & !D2 & !D3 & !M0 & !M1
+  # !D0 & !D1 & D2 & !D3 & !M0 & !M1
+  # D0 & D1 & !D2 & !D3 & !M0 & !M1
+
+D =>
+    !M0 & M1
+  # !D0 & !D2 & !D3 & !M0 & !M1
+  # D0 & D1 & !D2 & !D3 & !M0 & !M1
+  # !D0 & D1 & D2 & !D3 & !M0 & !M1
+  # D0 & !D1 & D2 & !D3 & !M0 & !M1
+
+DP =>
+    DP_IN & !M0 & !M1
+
+E =>
+    !M0 & M1
+  # !D0 & !D1 & !D2 & D3 & !M0 & !M1
+  # !D0 & !D3 & !M0 & !M1
+
+F =>
+    !M0 & M1
+  # !D0 & !D1 & !D3 & !M0 & !M1
+  # !D0 & !D1 & !D2 & D3 & !M0 & !M1
+  # !D0 & D1 & D2 & !D3 & !M0 & !M1
+
+G =>
+    !M0 & M1
+  # M0 & !M1
+  # D0 & D1 & !D2 & !D3 & !M0 & !M1
+  # !D0 & D2 & !D3 & !M0 & !M1
+  # !D0 & !D1 & !D2 & D3 & !M0 & !M1
+
+MODE_BCD =>
+    !M0 & !M1
+
+MODE_BLANK =>
+    M0 & M1
+
+MODE_ERROR =>
+    !M0 & M1
+
+MODE_MINUS =>
+    M0 & !M1
+
+A.oe  =>
+    1 
+
+B.oe  =>
+    1 
+
+C.oe  =>
+    1 
+
+D.oe  =>
+    1 
+
+DP.oe  =>
+    1 
+
+E.oe  =>
+    1 
+
+F.oe  =>
+    1 
+
+G.oe  =>
+    1 
+
+%END

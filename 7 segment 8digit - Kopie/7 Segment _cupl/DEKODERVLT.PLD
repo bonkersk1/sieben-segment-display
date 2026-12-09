@@ -1,0 +1,181 @@
+Name     BCD_7SEG_FINAL;
+PartNo   GAL22V10;
+Revision FINAL;
+Device   g22v10;
+
+/* =========================================================
+   PIN DEFINITIONS
+   ========================================================= */
+
+PIN 1  = BCD0;
+PIN 2  = BCD1;
+PIN 3  = BCD2;
+PIN 4  = BCD3;
+
+PIN 5  = MODE0;
+PIN 6  = MODE1;
+
+PIN 7  = DP_IN;
+
+PIN 14 = SEG_A;
+PIN 15 = SEG_B;
+PIN 16 = SEG_C;
+PIN 17 = SEG_D;
+PIN 18 = SEG_E;
+PIN 19 = SEG_F;
+PIN 20 = SEG_G;
+PIN 21 = SEG_DP;
+
+/* =========================================================
+   MODE DECODE
+   ========================================================= */
+
+MODE_BCD   = !MODE1 & !MODE0;
+MODE_MINUS = !MODE1 &  MODE0;
+MODE_ERROR =  MODE1 & !MODE0;
+MODE_BLANK =  MODE1 &  MODE0;
+
+/* =========================================================
+   SEGMENTS
+   ========================================================= */
+
+/* SEG_A */
+SEG_A =
+!MODE_BLANK &
+(
+    (MODE_BCD &
+        (
+            (!BCD3 & !BCD2 & !BCD1 & !BCD0) # /*0*/
+            (!BCD3 & !BCD2 & !BCD1 & BCD0)  # /*1*/
+            (!BCD3 & !BCD2 & BCD1 & !BCD0)  # /*2*/
+            (!BCD3 & !BCD2 & BCD1 & BCD0)   # /*3*/
+            (!BCD3 & BCD2 & !BCD1 & !BCD0)  # /*4*/
+            (!BCD3 & BCD2 & !BCD1 & BCD0)   # /*5*/
+            (!BCD3 & BCD2 & BCD1 & !BCD0)   # /*6*/
+            (!BCD3 & BCD2 & BCD1 & BCD0)    # /*7*/
+            (BCD3 & !BCD2 & !BCD1 & !BCD0)  # /*8*/
+            (BCD3 & !BCD2 & !BCD1 & BCD0)      /*9*/
+        )
+    )
+    # MODE_MINUS
+    # MODE_ERROR
+);
+
+/* SEG_B */
+SEG_B =
+!MODE_BLANK &
+(
+    (MODE_BCD &
+        (
+            (!BCD3 & !BCD2 & !BCD1 & BCD0)  # 1
+            (!BCD3 & !BCD2 & BCD1 & !BCD0)  # 2
+            (!BCD3 & !BCD2 & BCD1 & BCD0)   # 3
+            (!BCD3 & BCD2 & !BCD1 & !BCD0)  # 4
+            (!BCD3 & BCD2 & !BCD1 & BCD0)   # 5
+            (!BCD3 & BCD2 & BCD1 & !BCD0)   # 6
+            (!BCD3 & BCD2 & BCD1 & BCD0)    # 7
+            (BCD3 & !BCD2 & !BCD1 & !BCD0)  # 8
+            (BCD3 & !BCD2 & !BCD1 & BCD0)      /*9*/
+        )
+    )
+    # MODE_ERROR
+);
+
+/* SEG_C */
+SEG_C =
+!MODE_BLANK &
+(
+    (MODE_BCD &
+        (
+            (!BCD3 & !BCD2 & !BCD1 & BCD0)  # 1
+            (!BCD3 & !BCD2 & BCD1 & !BCD0)  # 2
+            (!BCD3 & !BCD2 & BCD1 & BCD0)   # 3
+            (!BCD3 & BCD2 & BCD1 & !BCD0)   # 6
+            (!BCD3 & BCD2 & BCD1 & BCD0)    # 7
+            (BCD3 & !BCD2 & !BCD1 & BCD0)      /*9*/
+        )
+    )
+    # MODE_ERROR
+);
+
+/* SEG_D */
+SEG_D =
+!MODE_BLANK &
+(
+    (MODE_BCD &
+        (
+            (!BCD3 & !BCD2 & !BCD1 & !BCD0) #0
+            (!BCD3 & !BCD2 & BCD1 & !BCD0)  #2
+            (!BCD3 & !BCD2 & BCD1 & BCD0)   #3
+            (!BCD3 & BCD2 & !BCD1 & !BCD0)  #4
+            (!BCD3 & BCD2 & !BCD1 & BCD0)   #5
+            (!BCD3 & BCD2 & BCD1 & !BCD0)   #6
+            (!BCD3 & BCD2 & BCD1 & BCD0)    #7
+            (BCD3 & !BCD2 & !BCD1 & !BCD0)  #8
+            (BCD3 & !BCD2 & !BCD1 & BCD0)      /*9*/
+        )
+    )
+    # MODE_MINUS
+    # MODE_ERROR
+);
+
+/* SEG_E */
+SEG_E =
+!MODE_BLANK &
+(
+    (MODE_BCD &
+        (
+            (!BCD3 & !BCD2 & !BCD1 & !BCD0) #0
+            (!BCD3 & BCD2 & !BCD1 & !BCD0)  #4
+            (!BCD3 & BCD2 & BCD1 & !BCD0)   #6
+            (!BCD3 & BCD2 & BCD1 & BCD0)    #7
+            (BCD3 & !BCD2 & !BCD1 & !BCD0)  #8
+        )
+    )
+    # MODE_ERROR
+);
+
+/* SEG_F */
+SEG_F =
+!MODE_BLANK &
+(
+    (MODE_BCD &
+        (
+            (!BCD3 & !BCD2 & !BCD1 & !BCD0) #0
+            (!BCD3 & !BCD2 & !BCD1 & BCD0)  #1
+            (!BCD3 & !BCD2 & BCD1 & BCD0)   #3
+            (!BCD3 & BCD2 & !BCD1 & !BCD0)  #4
+            (!BCD3 & BCD2 & !BCD1 & BCD0)   #5
+            (!BCD3 & BCD2 & BCD1 & !BCD0)   #6
+            (!BCD3 & BCD2 & BCD1 & BCD0)    #7
+            (BCD3 & !BCD2 & !BCD1 & !BCD0)  #8
+            (BCD3 & !BCD2 & !BCD1 & BCD0)      /*9*/
+        )
+    )
+    # MODE_ERROR
+);
+
+/* SEG_G */
+SEG_G =
+!MODE_BLANK &
+(
+    (MODE_BCD &
+        (
+            (!BCD3 & !BCD2 & !BCD1 & !BCD0)  #0
+            (!BCD3 & !BCD2 & !BCD1 & BCD0)   #1
+            (!BCD3 & !BCD2 & BCD1 & !BCD0)   #2
+            (!BCD3 & !BCD2 & BCD1 & BCD0)    #3
+            (!BCD3 & BCD2 & !BCD1 & !BCD0)   #4
+            (!BCD3 & BCD2 & !BCD1 & BCD0)    #5
+            (!BCD3 & BCD2 & BCD1 & !BCD0)    #6
+            (!BCD3 & BCD2 & BCD1 & BCD0)     #7
+            (BCD3 & !BCD2 & !BCD1 & !BCD0)   #8
+            (BCD3 & !BCD2 & !BCD1 & BCD0)       /*9*/
+        )
+    )
+    # MODE_MINUS
+    # MODE_ERROR
+);
+
+/* DECIMAL POINT */
+SEG_DP = DP_IN & !MODE_BLANK;

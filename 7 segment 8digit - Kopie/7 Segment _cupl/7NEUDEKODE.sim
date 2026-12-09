@@ -1,0 +1,112 @@
+%SIGNAL
+PIN   2 =  BCD0 
+PIN   3 =  BCD1 
+PIN   4 =  BCD2 
+PIN   5 =  BCD3 
+PIN   6 =  DP_IN 
+PIN   7 =  MODE0 
+PIN   8 =  MODE1 
+PIN  23 =  SEG_A 
+PIN  22 =  SEG_B 
+PIN  21 =  SEG_C 
+PIN  20 =  SEG_D 
+PIN  16 =  SEG_DP 
+PIN  19 =  SEG_E 
+PIN  18 =  SEG_F 
+PIN  17 =  SEG_G 
+%END
+
+%FIELD
+%END
+
+%EQUATION
+MODE_BCD =>
+    !MODE0 & !MODE1
+
+MODE_BLANK =>
+    MODE0 & MODE1
+
+MODE_ERROR =>
+    !MODE0 & MODE1
+
+MODE_MINUS =>
+    MODE0 & !MODE1
+
+SEG_A =>
+    !MODE0 & MODE1
+  # !BCD0 & !BCD2 & !BCD3 & !MODE0 & !MODE1
+  # BCD0 & BCD1 & !BCD3 & !MODE0 & !MODE1
+  # BCD0 & !BCD1 & BCD2 & !BCD3 & !MODE0 & !MODE1
+  # !BCD0 & BCD1 & BCD2 & !BCD3 & !MODE0 & !MODE1
+  # !BCD1 & !BCD2 & BCD3 & !MODE0 & !MODE1
+
+SEG_B =>
+    !BCD1 & !BCD2 & BCD3 & !MODE0 & !MODE1
+  # !BCD2 & !BCD3 & !MODE0 & !MODE1
+  # !BCD0 & !BCD1 & BCD2 & !BCD3 & !MODE0 & !MODE1
+  # BCD0 & BCD1 & BCD2 & !BCD3 & !MODE0 & !MODE1
+
+SEG_C =>
+    !BCD1 & !BCD2 & BCD3 & !MODE0 & !MODE1
+  # BCD0 & BCD1 & !BCD3 & !MODE0 & !MODE1
+  # !BCD1 & !BCD3 & !MODE0 & !MODE1
+  # !BCD0 & BCD1 & BCD2 & !BCD3 & !MODE0 & !MODE1
+
+SEG_D =>
+    !MODE0 & MODE1
+  # !BCD0 & !BCD2 & !BCD3 & !MODE0 & !MODE1
+  # BCD0 & BCD1 & !BCD2 & !BCD3 & !MODE0 & !MODE1
+  # BCD0 & !BCD1 & BCD2 & !BCD3 & !MODE0 & !MODE1
+  # !BCD0 & BCD1 & BCD2 & !BCD3 & !MODE0 & !MODE1
+  # !BCD1 & !BCD2 & BCD3 & !MODE0 & !MODE1
+
+SEG_DP =>
+    DP_IN & !MODE1
+  # DP_IN & !MODE0
+
+SEG_E =>
+    !MODE0 & MODE1
+  # !BCD0 & !BCD2 & !BCD3 & !MODE0 & !MODE1
+  # !BCD0 & BCD1 & BCD2 & !BCD3 & !MODE0 & !MODE1
+  # !BCD0 & !BCD1 & !BCD2 & BCD3 & !MODE0 & !MODE1
+
+SEG_F =>
+    !MODE0 & MODE1
+  # !BCD0 & !BCD1 & !BCD3 & !MODE0 & !MODE1
+  # BCD0 & !BCD1 & BCD2 & !BCD3 & !MODE0 & !MODE1
+  # !BCD0 & BCD1 & BCD2 & !BCD3 & !MODE0 & !MODE1
+  # !BCD1 & !BCD2 & BCD3 & !MODE0 & !MODE1
+
+SEG_G =>
+    !MODE0 & MODE1
+  # MODE0 & !MODE1
+  # BCD1 & !BCD2 & !BCD3 & !MODE0 & !MODE1
+  # !BCD1 & BCD2 & !BCD3 & !MODE0 & !MODE1
+  # !BCD0 & BCD1 & BCD2 & !BCD3 & !MODE0 & !MODE1
+  # !BCD1 & !BCD2 & BCD3 & !MODE0 & !MODE1
+
+SEG_A.oe  =>
+    1 
+
+SEG_B.oe  =>
+    1 
+
+SEG_C.oe  =>
+    1 
+
+SEG_D.oe  =>
+    1 
+
+SEG_DP.oe  =>
+    1 
+
+SEG_E.oe  =>
+    1 
+
+SEG_F.oe  =>
+    1 
+
+SEG_G.oe  =>
+    1 
+
+%END
