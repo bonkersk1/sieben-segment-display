@@ -1,0 +1,169 @@
+{COMPONENT C:\WINCUPL\WINCUPL\7 TEST.SYM
+
+ {ENVIRONMENT
+  {PDIFvrev 3.00}
+  {Program "CUPL(WM) Version 5.0a"}
+  {DBtype "Schematic"}
+  {DBvrev 1.01}
+  {DBtime "Mon Dec 29 05:39:19 2025 "}
+  {DBunit "MIL"}
+  {DBgrid 10}
+  {Lyrstr "WIRES" 1 "BUS" 1 "GATE" 2 "IEEE" 2 "PINFUN" 3 "PINNUM" 1 
+          "PINNAM" 6 "PINCON" 4 "REFDES" 2 "ATTR" 6 "SDOT" 1 
+          "DEVICE" 5 "OUTLIN" 5 "ATTR2" 6 "NOTES" 6 "NETNAM" 4 
+          "CMPNAM" 5 "BORDER" 5}
+ }
+
+ {USER
+  {VIEW
+   {Mode SYMB}
+   {Nlst OPEN}
+   {Vw 0 0 2}
+   {Lv 12 2 2 2 0 0 2 2 2 2 0 0 2 1 2 0 0 0 0}
+   {Gs 10 10}
+  }
+ }
+
+ {DISPLAY
+  [Ly "PINNUM"]
+  [Ls "SOLID"][Wd 0]
+  [Ts 15][Tj "LC"][Tr 0][Tm "N"]
+ }
+
+ {SYMBOL
+  {PIN_DEF
+   [Ly "PINCON"]
+   {P D0 {Pt "INPUT"}{Lq 0}{Ploc 100 220}}
+   {P D1 {Pt "INPUT"}{Lq 0}{Ploc 100 200}}
+   {P D2 {Pt "INPUT"}{Lq 0}{Ploc 100 180}}
+   {P D3 {Pt "INPUT"}{Lq 0}{Ploc 100 160}}
+   {P DP_IN {Pt "INPUT"}{Lq 0}{Ploc 100 140}}
+   {P BLANK {Pt "INPUT"}{Lq 0}{Ploc 100 120}}
+   {P SEG_C {Pt "INPUT"}{Lq 0}{Ploc 100 100}}
+   {P SEG_D {Pt "INPUT"}{Lq 0}{Ploc 100 80}}
+   {P SEG_E {Pt "INPUT"}{Lq 0}{Ploc 100 60}}
+   {P SEG_F {Pt "INPUT"}{Lq 0}{Ploc 100 40}}
+   {P SEG_G {Pt "INPUT"}{Lq 0}{Ploc 100 20}}
+   {P SEG_A {Pt "I/O"}{Lq 0}{Ploc 310 20}}
+   {P SEG_B {Pt "I/O"}{Lq 0}{Ploc 310 40}}
+   {P SEG_DP {Pt "I/O"}{Lq 0}{Ploc 310 60}}
+  }
+
+  {PKG
+   [Ly "REFDES"]
+   [Ts 25][Tj "CB"][Tr 0][Tm "N"]
+   {Rdl 205 250}
+
+   [Ly "PINNUM"]
+   [Ts 15][Tj "RC"]
+   {Pnl 120 230}
+   {Pnl 120 210}
+   {Pnl 120 190}
+   {Pnl 120 170}
+   {Pnl 120 150}
+   {Pnl 120 130}
+   {Pnl 120 110}
+   {Pnl 120 90}
+   {Pnl 120 70}
+   {Pnl 120 50}
+   {Pnl 120 30}
+   [Ts 15][Tj "LC"]
+   {Pnl 290 30}
+   {Pnl 290 50}
+   {Pnl 290 70}
+
+   {Sd A 2 3 4 5 6 7 16 17 18 19 20 14 15 21}
+  }
+
+  {PIC
+   [Ly "GATE"]
+   [Ts 15][Tj "LC"][Tr 0][Tm "N"]
+   {R 130 240 280 0}
+   {L 130 220 100 220}
+   {L 130 200 100 200}
+   {L 130 180 100 180}
+   {L 130 160 100 160}
+   {L 130 140 100 140}
+   {L 130 120 100 120}
+   {L 130 100 100 100}
+   {L 130 80 100 80}
+   {L 130 60 100 60}
+   {L 130 40 100 40}
+   {L 130 20 100 20}
+   {L 280 20 310 20}
+   {L 280 40 310 40}
+   {L 280 60 310 60}
+   [Ly "PINNAM"]
+   [Tj "LC"]
+   {T "D0" 140 220}
+   {T "D1" 140 200}
+   {T "D2" 140 180}
+   {T "D3" 140 160}
+   {T "DP_IN" 140 140}
+   {T "BLANK" 140 120}
+   {T "SEG_C" 140 100}
+   {T "SEG_D" 140 80}
+   {T "SEG_E" 140 60}
+   {T "SEG_F" 140 40}
+   {T "SEG_G" 140 20}
+   [Tj "RC"]
+   {T "SEG_A" 270 20}
+   {T "SEG_B" 270 40}
+   {T "SEG_DP" 270 60}
+   [Ly "DEVICE"]
+   [Tj "CT"]
+   {T "G22V10" 205 -10}
+  }
+
+  {ATR
+   {IN
+    {Org 100 20}
+    {Ty 255}
+   }
+   {EX
+    [Ly "ATTR2"]
+    [Ts 12][Tj "CT"][Tr 0][Tm "N"]
+    {At PLD C:\WINCUPL\WINCUPL\7 TEST 205 240}
+   }
+  }
+ }
+
+ {DETAIL
+  {ANNOTATE
+  }
+
+  {NET_DEF
+   {N D0
+   }
+   {N D1
+   }
+   {N D2
+   }
+   {N D3
+   }
+   {N DP_IN
+   }
+   {N BLANK
+   }
+   {N SEG_C
+   }
+   {N SEG_D
+   }
+   {N SEG_E
+   }
+   {N SEG_F
+   }
+   {N SEG_G
+   }
+   {N SEG_A
+   }
+   {N SEG_B
+   }
+   {N SEG_DP
+   }
+  }
+
+  {SUBCOMP
+  }
+ }
+}

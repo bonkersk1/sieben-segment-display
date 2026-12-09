@@ -1,0 +1,11 @@
+
+			(!BCD3 & !BCD2 & !BCD1 & !BCD0) # /*0*/
+            (!BCD3 & !BCD2 & !BCD1 & BCD0)  # /*1*/
+            (!BCD3 & !BCD2 & BCD1 & !BCD0)  # /*2*/
+            (!BCD3 & !BCD2 & BCD1 & BCD0)   # /*3*/
+            (!BCD3 & BCD2 & !BCD1 & !BCD0)  # /*4*/
+            (!BCD3 & BCD2 & !BCD1 & BCD0)   # /*5*/
+            (!BCD3 & BCD2 & BCD1 & !BCD0)   # /*6*/
+            (!BCD3 & BCD2 & BCD1 & BCD0)    # /*7*/
+            (BCD3 & !BCD2 & !BCD1 & !BCD0)  # /*8*/
+            (BCD3 & !BCD2 & !BCD1 & BCD0)      /*9*/

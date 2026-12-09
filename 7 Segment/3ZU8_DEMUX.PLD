@@ -1,0 +1,35 @@
+Name     3zu8_DEMUX ;
+
+PartNo   001;
+Revision A;
+Device   g16v8;
+
+/* =========================
+   PIN DEFINITIONS
+   ========================= */
+
+PIN 2  = D0;     /* LSB */
+PIN 3  = D1;
+PIN 4  = D2;     /* MSB */
+
+PIN 12 = DIG0;
+PIN 13 = DIG1;
+PIN 14 = DIG2;
+PIN 15 = DIG3;
+PIN 16 = DIG4;
+PIN 17 = DIG5;
+PIN 18 = DIG6;
+PIN 19 = DIG7;
+
+/* =========================
+   3 ? 8 DECODER
+   ========================= */
+
+DIG0 = !D2 & !D1 & !D0;
+DIG1 = !D2 & !D1 &  D0;
+DIG2 = !D2 &  D1 & !D0;
+DIG3 = !D2 &  D1 &  D0;
+DIG4 =  D2 & !D1 & !D0;
+DIG5 =  D2 & !D1 &  D0;
+DIG6 =  D2 &  D1 & !D0;
+DIG7 =  D2 &  D1 &  D0;
