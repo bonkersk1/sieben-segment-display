@@ -24,3 +24,5 @@ Auf der Displayplatine übernimmt der **GAL22V10** die Segmentdekodierung. Ein *
 | [Archiv](archiv/) | KiCad-Sicherungen und lokale Einstellungen |
 
 Das Displayprojekt ist für Microsoft Flight Simulator 2020 und 2024 gedacht. Download und Arduino-Beispiele zur PC-Anbindung stehen im verlinkten Originalprojekt, das MSFS 2020 beschreibt.
+
+Feel free to modify this project or make it better, as long as you follow the license terms that apply to the files you use.
