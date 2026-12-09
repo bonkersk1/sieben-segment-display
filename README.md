@@ -8,7 +8,7 @@ Sieben-Segment-Display für Microsoft Flight Simulator 2020 und Microsoft Flight
 | [CUPL und JEDEC](firmware/cupl/) | Digit-Demultiplexer, Segmentdecoder und Programmierdateien für GAL16V8 und GAL22V10 |
 | [KiCad und Gerber](hardware/schaltplaene/) | Editierbarer Schaltplan, Leiterplatte, lokale Footprints und Fertigungsdaten |
 | [3D-Druck](mechanik/3d-druck/) | Displaydeckel und Rückseite |
-| [Archiv](archiv/) | KiCad-Sicherungen, lokale Einstellungen und das originale CUPL-ZIP |
+| [Archiv](archiv/) | KiCad-Sicherungen und lokale Einstellungen |
 
 ## PC-Anbindung der Displays
 
