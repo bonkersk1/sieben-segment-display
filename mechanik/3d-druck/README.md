@@ -1,3 +1,4 @@
 # 3D-Druck
 
-CAD-Quelldateien und STL- oder 3MF-Exporte je Bauteil zusammen ablegen.
+- [Displaydeckel](Display%20Deckel.3mf)
+- [Displayrückseite](Display%20R%C3%BCckseite.3mf)
